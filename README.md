@@ -254,6 +254,7 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 
 ----
 ## Libraries and Tools
+* **unitree-isaaclab3-sim2real-migrator**: Offline zero-dependency Python pre-flight CLI auditing Isaac Lab 3.0 `unitree_rl_lab` (`G1`/`Go2`/`R1`/`H2`/`As2`) task registries, split `policy.onnx` + `policy.onnx.data` weights, `xyzw` `.npz` archives, and C++ ONNX Runtime / Eigen UB. [[Code](https://github.com/zbrteamo/unitree-isaaclab3-sim2real-migrator)]
 * **VeRL-Omni**: Easy, fast, and stable RL training for diffusion and omni-modality models. [[Code](https://github.com/verl-project/verl-omni)] [[Docs](https://verl-omni.readthedocs.io/en/latest/index.html)]
 * **Provael**: Adversarial evaluation for vision-language-action policies: attack families, a benign control arm, and a signed leaderboard. Simulation only. [[Code](https://github.com/provael/provael)] [[Docs](https://docs.provael.com)] [[Website](https://www.provael.com)]
 
