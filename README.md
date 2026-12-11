@@ -9,6 +9,7 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 ---
 ## Overview
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 - [Awesome-LLM-Robotics ](#awesome-llm-robotics-)
   - [Overview](#overview)
   - [Surveys](#surveys)
