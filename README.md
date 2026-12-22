@@ -232,6 +232,7 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 ---
 ## Simulation Frameworks
 * **RIFT**: "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?", *arXiv, Nov 2026*. [[Paper](https://arxiv.org/abs/2611.41314)] [[Code](https://github.com/JunhaoWu7/RIFT)] [[Website](https://rift-team.github.io/)]
+* **Alloy**: "Alloy: A Multi-Material Physics Engine for Robot Learning", *arXiv, Nov 2026*. [[Paper](https://arxiv.org/abs/2611.16312)] [[Code](https://github.com/argonrobotics-ai/alloy)] [[Website](https://alloy.argonrobotics.ai)]
 * **RoboSimStudio**: "RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks", *arXiv, Oct 2026*. [[Paper](https://arxiv.org/abs/2610.18835)] [[Code](https://github.com/robosimstudio/robosimstudio)] [[Website](https://robosimstudio.github.io/)]
 * **RoboQuest**: "RoboQuest: Generalist Physical Agents that Search, Inspect and Test", *arXiv, Oct 2026*. [[Paper](https://arxiv.org/abs/2610.10388)] [[Code](https://github.com/declare-lab/RoboQuest)] [[Website](https://declare-lab.github.io/RoboQuest/)]
 * **RescueBench**: "RescueBench: Can Embodied Agents Save Lives in the Wild?", *NeurIPS Evaluations and Datasets Track, 2026*. [[Paper](https://arxiv.org/abs/2606.01848)] [[Code](https://github.com/UnrealZoo/RescueBench)]
