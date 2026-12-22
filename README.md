@@ -80,6 +80,7 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 * **RoboQuest**: "RoboQuest: Generalist Physical Agents that Search, Inspect and Test", *arXiv, Oct 2026*. [[Paper](https://arxiv.org/abs/2610.10388)] [[Code](https://github.com/declare-lab/RoboQuest)] [[Website](https://declare-lab.github.io/RoboQuest/)]
 * **EMPIRIC**: "EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning", *arXiv, Sep 2026*. [[Paper](https://arxiv.org/abs/2609.35047)] [[Code](https://github.com/BasisResearch/predicators)] [[Website](https://yichao-liang.github.io/empiric)]
 * **EMem**: "EmbodiedMemory-Bench: Benchmarking Embodied Memory for Long-Horizon Embodied Tasks", *arXiv, Sep 2026*. [[Paper](https://arxiv.org/abs/2609.28236)] [[Code](https://github.com/ZJU-OmniAI/Embodied-Omni/tree/main/embodied_memory)] [[Website](https://zju-omniai.github.io/Embodied-Omni/EmbodiedMemoryBench/)]
+* **VegAS**: "Think Twice, Act Once: Verifier-Guided Action Selection For Embodied Agents", *CVPR Findings, Jun 2026*. [[Paper](https://arxiv.org/abs/2605.12620)] [[Code](https://github.com/nishadsinghi/vegas)] [[Website](https://nishadsinghi.github.io/vegas)]
 * **ExoPredicator**: "ExoPredicator: Learning Abstract Models of Dynamic Worlds for Robot Planning", *ICLR, Apr 2026*. [[Paper](https://arxiv.org/abs/2509.26255)] [[Code](https://github.com/BasisResearch/predicators)] [[Blog](https://www.basis.ai/blog/exopredicator/)]
 * **VLM-MPC**: "VLM-MPC: Model predictive controller augmented vision language model for autonomous driving", *Transportation Research Part C: Emerging Technologies, Feb 2026*. [[Paper](https://www.sciencedirect.com/science/article/pii/S0968090X25004917)] [[arXiv](https://arxiv.org/abs/2408.04821)] [[Code](https://github.com/Keke-Long/VLM-MPC)]
 * **Code-as-Monitor**: "Constraint-aware Visual Programming for Reactive and Proactive Robotic Failure Detection", *CVPR, Jun 2025*. [[Paper](https://arxiv.org/abs/2412.04455)] [[Project](https://zhoues.github.io/Code-as-Monitor/)]
@@ -135,12 +136,15 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 
 ---
 ## Manipulation
+* **AgentRoboCritic**: "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control", *arXiv, Nov 2026*. [[Paper](https://arxiv.org/abs/2611.26613)] [[Code](https://github.com/cxcscmu/AgentRoboCritic)] [[Website](https://adu2021.github.io/blog/AgentRoboCritic/)]
 * **RobotUse**: "RobotUse: Allocating Computation, Context, and Decisions", *arXiv, Oct 2026*. [[Paper](https://arxiv.org/abs/2610.04929)] [[Code](https://github.com/robotuse-team/RobotUse)] [[Website](https://robotuse-team.github.io/)]
 * **ACRO**: "ACRO: Actor–Critic Rollout Orchestration", *Preprint, Oct 2026*. [[Paper](https://junhoo.me/acro/assets/paper/acro-preprint.pdf)] [[Code](https://github.com/JunHoo-Lee/ACRO)] [[Website](https://junhoo.me/acro)]
+* **OpenRUA**: "OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies", *ICLR, 2027*. [[Paper](https://arxiv.org/abs/2610.02459)] [[Code](https://github.com/terminalworld/OpenRUA)] [[Website](https://openrua.sh/)]
 * **Spotter**: "Spotter: Let the Embodied Model Lead, and the VLM Reflect for It", *arXiv, Sep 2026*. [[Paper](https://arxiv.org/abs/2609.36808)] [[Code](https://github.com/zqc3117/Spotter)] [[Website](https://zqc3117.github.io/Spotter/)]
 * **APPL**: "Agent Priors-guided Policy Learning", *arXiv, Sep 2026*. [[Paper](https://arxiv.org/abs/2609.35690)] [[Code](https://github.com/Agentics-robotics/Agent-Priors-guided-Policy-Learning)] [[Website](https://agentics-robotics.github.io/APPL/)]
 * **RHD**: "Recursive Harness Distillation across Agents for Robot Manipulation", *arXiv, Sep 2026*. [[Paper](https://arxiv.org/abs/2609.33378)] [[Website](https://seungyeon.me/RHD/)]
 * **CAPEX**: "CAPEX: Efficiently Distilling Foundation Model Behavior into Deployable Robot Policies through Experience-Adaptive Reasoning", *arXiv, Sep 2026*. [[Paper](https://arxiv.org/abs/2609.33007)] [[Website](https://capex-paper.github.io/)]
+* **MolmoMotion**: "MolmoMotion: Forecasting Point Trajectories in 3D with Language Instruction", *arXiv, Jun 2026*. [[Paper](https://arxiv.org/abs/2606.18558)]
 * **SeeTraceAct**: "SeeTraceAct: Visibility-Aware Latent Planning from Cross-Embodiment Demonstration Videos", *arXiv, Jun 2026; CoRL 2026*. [[Paper](https://arxiv.org/abs/2606.02745)]
 * **EVE**: "EVE: A Generator-Verifier System for Generative Policies", *arXiv, Dec 2025; ICRA Workshops 2026*. [[Paper](https://arxiv.org/abs/2512.21430)]
 * **π\*0.6**: "π\*0.6: a VLA That Learns From Experience", *arXiv, Nov 2025*. [[Paper](https://arxiv.org/abs/2511.14759)]
@@ -208,6 +212,7 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 
 ---
 ## Instructions and Navigation
+* "Training-Free Target-Aware Refinement of 3D Gaussian Language Map", *arXiv, Oct 2026*. [[Paper](https://arxiv.org/abs/2610.21619)] [[Website](https://lab-of-ai-and-robotics.github.io/target-aware-langmap/)]
 * **RoboSpatial**: "RoboSpatial: Teaching Spatial Understanding to 2D and 3D Vision-Language Models for Robotics", *CVPR, Jun 2025*. [[Paper](https://arxiv.org/abs/2411.16537)] [[Code](https://github.com/NVlabs/RoboSpatial)] [[Website](https://chanh.ee/RoboSpatial/)]
 * **LLMxRobot**: "Autonomous Driving Systems with On-Board LLMs", *RSS, Apr 2025* [[Paper](https://www.roboticsproceedings.org/rss21/p140.pdf)] [[Code](https://github.com/ForzaETH/LLMxRobot)] [[Website](https://www.youtube.com/watch?v=4iGN1uBl4v4)]
 * **LAMP**: "LAMP: Implicit Language Map for Robot Navigation", *RA-L, 2025*. [[Paper](https://arxiv.org/abs/2602.11862)] [[Website](https://lab-of-ai-and-robotics.github.io/LAMP/)]
@@ -226,7 +231,9 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 
 ---
 ## Simulation Frameworks
+* **RIFT**: "RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?", *arXiv, Nov 2026*. [[Paper](https://arxiv.org/abs/2611.41314)] [[Code](https://github.com/JunhaoWu7/RIFT)] [[Website](https://rift-team.github.io/)]
 * **Alloy**: "Alloy: A Multi-Material Physics Engine for Robot Learning", *arXiv, Nov 2026*. [[Paper](https://arxiv.org/abs/2611.16312)] [[Code](https://github.com/argonrobotics-ai/alloy)] [[Website](https://alloy.argonrobotics.ai)]
+* **RoboSimStudio**: "RoboSimStudio: An Interactive Toolkit for Human and Agent Rapid Real2Sim of Robot Manipulation Tasks", *arXiv, Oct 2026*. [[Paper](https://arxiv.org/abs/2610.18835)] [[Code](https://github.com/robosimstudio/robosimstudio)] [[Website](https://robosimstudio.github.io/)]
 * **RoboQuest**: "RoboQuest: Generalist Physical Agents that Search, Inspect and Test", *arXiv, Oct 2026*. [[Paper](https://arxiv.org/abs/2610.10388)] [[Code](https://github.com/declare-lab/RoboQuest)] [[Website](https://declare-lab.github.io/RoboQuest/)]
 * **RescueBench**: "RescueBench: Can Embodied Agents Save Lives in the Wild?", *NeurIPS Evaluations and Datasets Track, 2026*. [[Paper](https://arxiv.org/abs/2606.01848)] [[Code](https://github.com/UnrealZoo/RescueBench)]
 * **UnrealZoo**: "UnrealZoo: Enriching Photo-realistic Virtual Worlds for Embodied AI", *ICCV Highlight, 2025*. [[Paper](https://arxiv.org/abs/2412.20977)] [[Code](https://github.com/UnrealZoo/unrealzoo-gym)] [[Website](https://unrealzoo.site/)]
@@ -243,6 +250,7 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 
 ---
 ## Safety, Risks, Red Teaming, and Adversarial Testing
+* **LEASH**: "LEASH: Stay Safe in Agentic Robotics", *arXiv 2026*. [[Paper](https://arxiv.org/abs/2611.14115)] [[Code](https://github.com/zhuqinfeng1999/LEASH)] [[Website](https://zhuqinfeng1999.github.io/LEASH/)]
 * **Hide-and-Seek**: "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring", *arXiv, May 2026; NeurIPS 2026*. [[Paper](https://arxiv.org/abs/2605.30834)]
 * **BadVLA**: "Towards Backdoor Attacks on Vision-Language-Action Models via Objective-Decoupled Optimization", *arXiv, May 2025*. [[Paper](https://www.arxiv.org/abs/2505.16640)] [[Code](https://github.com/Zxy-MLlab/BadVLA)] [[Website](https://badvla-project.github.io/)]
 * **RoboPAIR**: "Jailbreaking LLM-Controlled Robots", *International Conference on Robotics and Automation (ICRA) May 2025*. [[Paper](https://arxiv.org/abs/2410.13691)] [[Website](https://robopair.org/)]
@@ -255,6 +263,7 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 
 ----
 ## Libraries and Tools
+* **DDBR (`robo_vlm_qc`)**: Splice-safe VLM trajectory quality control, 30fps BAFT 2D tracking, and bilingual NLE Studio for LeRobot v2/v3, HDF5, and egocentric hand datasets. [[Code](https://github.com/LVultimatefun/DDBR)]
 * **VeRL-Omni**: Easy, fast, and stable RL training for diffusion and omni-modality models. [[Code](https://github.com/verl-project/verl-omni)] [[Docs](https://verl-omni.readthedocs.io/en/latest/index.html)]
 * **Provael**: Adversarial evaluation for vision-language-action policies: attack families, a benign control arm, and a signed leaderboard. Simulation only. [[Code](https://github.com/provael/provael)] [[Docs](https://docs.provael.com)] [[Website](https://www.provael.com)]
 
