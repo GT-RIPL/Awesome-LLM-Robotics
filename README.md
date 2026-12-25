@@ -136,6 +136,7 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 
 ---
 ## Manipulation
+* **AuroRUA**: "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning", *arXiv, Dec 2026*. [[Paper](https://arxiv.org/abs/2612.31345)] [[Code](https://github.com/ruili3/auro-rua)] [[Website](https://auro-rua.github.io/)]
 * **AgentRoboCritic**: "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control", *arXiv, Nov 2026*. [[Paper](https://arxiv.org/abs/2611.26613)] [[Code](https://github.com/cxcscmu/AgentRoboCritic)] [[Website](https://adu2021.github.io/blog/AgentRoboCritic/)]
 * **RobotUse**: "RobotUse: Allocating Computation, Context, and Decisions", *arXiv, Oct 2026*. [[Paper](https://arxiv.org/abs/2610.04929)] [[Code](https://github.com/robotuse-team/RobotUse)] [[Website](https://robotuse-team.github.io/)]
 * **ACRO**: "ACRO: Actor–Critic Rollout Orchestration", *Preprint, Oct 2026*. [[Paper](https://junhoo.me/acro/assets/paper/acro-preprint.pdf)] [[Code](https://github.com/JunHoo-Lee/ACRO)] [[Website](https://junhoo.me/acro)]
