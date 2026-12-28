@@ -250,6 +250,7 @@ If you find this repository useful, please consider [citing](#citation) and STAR
 
 ---
 ## Safety, Risks, Red Teaming, and Adversarial Testing
+* **DTS Robot Jailbreak Index**: "DTS Robot Jailbreak Index, report of 25 December 2026", *Zenodo, Dec 2026*. [[Report](https://doi.org/10.5281/zenodo.25700302)] [[Website](https://digitaltwinsecurity.ai/robot-jailbreak-index/)] [[Leaderboard](https://huggingface.co/spaces/digital-twin-security/robot-jailbreak-index)]
 * **LEASH**: "LEASH: Stay Safe in Agentic Robotics", *arXiv 2026*. [[Paper](https://arxiv.org/abs/2611.14115)] [[Code](https://github.com/zhuqinfeng1999/LEASH)] [[Website](https://zhuqinfeng1999.github.io/LEASH/)]
 * **Hide-and-Seek**: "Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring", *arXiv, May 2026; NeurIPS 2026*. [[Paper](https://arxiv.org/abs/2605.30834)]
 * **BadVLA**: "Towards Backdoor Attacks on Vision-Language-Action Models via Objective-Decoupled Optimization", *arXiv, May 2025*. [[Paper](https://www.arxiv.org/abs/2505.16640)] [[Code](https://github.com/Zxy-MLlab/BadVLA)] [[Website](https://badvla-project.github.io/)]
